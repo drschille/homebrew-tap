@@ -1,16 +1,19 @@
-# Homebrew tap for Execution Plan
+# Homebrew tap
 
-Install the CLI and start a local board:
+Install the sermon search API:
+
+```sh
+brew install drschille/tap/message-ai-search
+message-search
+```
+
+On first launch, the command unpacks the bundled sermon corpus, imports it into a local SQLite database, and starts the API at `http://127.0.0.1:8987`. Data persists in the user's application data directory.
+
+To install the execution planner:
 
 ```sh
 brew install drschille/tap/execution-plan
 execution-plan init ./planning
 ```
 
-If Homebrew asks you to review the formula before installing it, review
-[`Formula/execution-plan.rb`](Formula/execution-plan.rb), then run
-`brew trust --formula drschille/tap/execution-plan`.
-
-Use `--outline outline.json` to initialize from an approved outline.
-See the [Execution Plan repository](https://github.com/drschille/execution-plan)
-for the plan format and skill workflow.
+If Homebrew asks you to review a formula before installing it, review the corresponding file in `Formula/`, then use `brew trust --formula <formula>`.

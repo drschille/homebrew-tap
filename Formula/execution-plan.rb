@@ -1,8 +1,8 @@
 class ExecutionPlan < Formula
   desc "Local execution planner and dependency board for Git projects"
   homepage "https://github.com/drschille/execution-plan"
-  url "https://github.com/drschille/execution-plan/releases/download/v0.6.0/execution-plan-0.6.0-source.tar.gz"
-  sha256 "972bb3d6aae65b38602978c1b8ce3cb452f232ac2f3f7248896b7324ba645289"
+  url "https://github.com/drschille/execution-plan/releases/download/v0.6.1/execution-plan-0.6.1-source.tar.gz"
+  sha256 "1655796f58d0602a2100cb366cee5ffa889fb59c0bd2b0b25da16e4b79d473da"
   license "MIT"
 
   depends_on "python@3.12"
@@ -24,5 +24,9 @@ class ExecutionPlan < Formula
            pkgshare/"examples/community-garden.json"
     assert_path_exists testpath/"plan.json"
     assert_path_exists testpath/".agents/skills/project-breakdown/SKILL.md"
+    system bin/"execution-plan", "update"
+    assert_path_exists testpath/"dependency-graph.html"
+    assert_path_exists testpath/"dependency-graph.css"
+    assert_path_exists testpath/"dependency-graph.js"
   end
 end

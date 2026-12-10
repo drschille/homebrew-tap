@@ -1,8 +1,8 @@
 class ExecutionPlan < Formula
   desc "Local execution planner and dependency board for Git projects"
   homepage "https://github.com/drschille/execution-plan"
-  url "https://github.com/drschille/execution-plan/releases/download/v0.5.1/execution-plan-0.5.1-source.tar.gz"
-  sha256 "2cfd4439dca4c92c6cbe93f59c3cf00aa47713587efcaec5fc5749c73e8bdc9d"
+  url "https://github.com/drschille/execution-plan/releases/download/v0.6.0/execution-plan-0.6.0-source.tar.gz"
+  sha256 "972bb3d6aae65b38602978c1b8ce3cb452f232ac2f3f7248896b7324ba645289"
   license "MIT"
 
   depends_on "python@3.12"
